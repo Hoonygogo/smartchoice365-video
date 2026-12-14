@@ -1,0 +1,14 @@
+{
+  "provider": "Cloudflare Workers AI",
+  "model": "@cf/black-forest-labs/flux-2-klein-4b",
+  "paidFallback": false,
+  "status": "ready_for_visual_review",
+  "calls": 1,
+  "referenceImageConditioningUsed": true,
+  "referenceSha256": "a06f6f7a3ebeab7c9d952621d0ff9e56bfaa8ff7a9c9ba6d963599234bd0c57e",
+  "image": "artifacts/naver/2026-12-14-ai-glasses-v5/naver-ai-glasses-cover-v5.jpg",
+  "width": 1448,
+  "height": 1448,
+  "sha256": "9b1016573699227718867485016ddff06ba004d65929a519802f461c825c336b",
+  "logo": "assets/smartchoice365-brand-logo-v1.png"
+}
