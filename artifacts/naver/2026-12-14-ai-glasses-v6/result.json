@@ -1,0 +1,12 @@
+{
+  "provider": "Cloudflare Workers AI",
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "paidFallback": false,
+  "status": "ready_for_visual_review",
+  "calls": 1,
+  "image": "artifacts/naver/2026-12-14-ai-glasses-v6/naver-ai-glasses-cover-v6.jpg",
+  "width": 1448,
+  "height": 1448,
+  "sha256": "367a1e8eaf42cd21d18cd3f98fe7577869097e2a6513799bed903b5a061d8ba4",
+  "logo": "assets/smartchoice365-brand-logo-v1.png"
+}
